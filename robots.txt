@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adalina-rep.github.io/blogs/whatsappstatusaver/sitemap.xml
